@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome - Letter Counter</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { 
+      background: #eef2f7; 
+      min-height: 100vh; 
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar-custom { 
+      background: #fff; 
+      border-bottom: 1px solid #dee2e6; 
+    }
+    .brand-name { 
+      font-weight: 800; 
+      letter-spacing: 0.3px; 
+      color: #343a40;
+    }
+    .hero-section { 
+      max-width: 760px; 
+      margin: 60px auto; 
+      padding: 60px 20px; 
+    }
+    .card-light { 
+      border: none; 
+      border-radius: 16px; 
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08); 
+    }
+    .btn-wide { min-width: 150px; }
+    .text-muted-custom { color: #6c757d; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-custom">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="/">Letter Counter</a>
+      <div class="d-flex gap-2">
+        <a class="btn btn-outline-dark btn-sm" href="/login">Sign In</a>
+        <a class="btn btn-success btn-sm" href="/register">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main class="hero-section">
+    <div class="card card-light">
+      <div class="card-body text-center p-5">
+        <h1 class="mb-3">Welcome to Letter Counter</h1>
+        <p class="text-muted-custom mb-4">
+          Sign up or log in to upload your <b>Limerick.txt</b> file and see a detailed letter count.
+        </p>
+
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+          <a href="/login" class="btn btn-outline-dark btn-wide">Sign In</a>
+          <a href="/register" class="btn btn-success btn-wide">Sign Up</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-muted-custom mt-4 mb-0" style="font-size: 0.95rem;">
+      Built with Flask & SQLite3 • Minimal Design
+    </p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

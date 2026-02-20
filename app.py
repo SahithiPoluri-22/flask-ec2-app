@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 from flask import Flask, render_template, request, redirect, url_for, session, send_file
 import sqlite3
 import os
@@ -167,6 +167,7 @@ def download_file(filename):
 
 if __name__ == '__main__':
     app.run(debug=True)
+
 =======
 from flask import Flask, render_template, request, redirect, url_for, session, send_file
 import sqlite3
@@ -336,4 +337,4 @@ def download_file(filename):
 
 if __name__ == '__main__':
     app.run(debug=True)
->>>>>>> a1bd15c537b01d7940997619c3b7920ed5d0e555
+
